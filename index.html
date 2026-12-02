@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bautizo de Aaron</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo decorativo: cielo, nubes y estrellas -->
+  <div class="cielo">
+    <div class="nube nube1"></div>
+    <div class="nube nube2"></div>
+    <div class="nube nube3"></div>
+    <span class="estrella-fondo" style="top: 8%; left: 12%;">⭐</span>
+    <span class="estrella-fondo" style="top: 20%; left: 82%; animation-delay: 1s;">✨</span>
+    <span class="estrella-fondo" style="top: 55%; left: 6%; animation-delay: 2s;">✨</span>
+    <span class="estrella-fondo" style="top: 70%; left: 90%; animation-delay: 0.5s;">⭐</span>
+    <span class="estrella-fondo" style="top: 90%; left: 30%; animation-delay: 1.5s;">✨</span>
+  </div>
+
+  <!-- Pantalla 1: inicio -->
+  <div id="pantallaInicio" class="pantalla">
+    <div class="tarjeta">
+      <div class="marco-bebe">
+        <img src="img/bebe.png" alt="Aaron">
+      </div>
+      <p class="mini">Acompáñame a celebrar mi</p>
+      <h1 class="titulo">Bautizo</h1>
+      <div class="liston"><span>Aaron Neftaly</span></div>
+      <p class="instruccion">
+        Ayúdame a atrapar <b>15</b> estrellas, biberones y ositos para descubrir mi invitación 💙
+      </p>
+      <button id="btnJugar" class="boton">¡Jugar!</button>
+    </div>
+  </div>
+
+  <!-- Pantalla 2: juego -->
+  <div id="pantallaJuego" class="pantalla oculta">
+    <div class="contenedor-juego">
+      <div id="marcador">⭐ <span id="puntos">0</span> / 15</div>
+      <div class="barra-fondo">
+        <div id="barraProgreso"></div>
+      </div>
+      <div id="areaJuego">
+        <img id="bebe" src="img/bebe.png" alt="Bebé">
+      </div>
+      <p class="ayuda">Mueve tu dedo para llevar a Aaron</p>
+    </div>
+  </div>
+
+  <!-- Pantalla 3: invitación -->
+  <div id="pantallaInvitacion" class="pantalla oculta">
+    <div class="contenedor-invitacion">
+      <h2 class="titulo-ganaste">¡Lo lograste! 🎉</h2>
+      <img id="imgInvitacion" src="img/invitacion.png" alt="Invitación al bautizo de Aaron">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
